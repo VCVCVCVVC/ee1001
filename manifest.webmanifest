@@ -1,0 +1,115 @@
+{
+  "id": "/ee1001/",
+  "name": "مقدمة في الهندسة",
+  "short_name": "مقدمة هندسة",
+  "description": "ملخص وأسئلة مادة مقدمة في الهندسة EE1001T: خمسة أقسام بالإنجليزي والعربي، و390 سؤال مع الشرح منها 64 جاءت في الفاينل، واختبار تجريبي. يشتغل بدون نت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#ffc61a",
+  "theme_color": "#ffc61a",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "shot-phone-1.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "الصفحة الرئيسية"
+    },
+    {
+      "src": "shot-phone-2.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "خطوة من الملخص"
+    },
+    {
+      "src": "shot-phone-3.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "سؤال من الفاينل مع الشرح"
+    },
+    {
+      "src": "shot-wide-1.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "الصفحة الرئيسية على الكمبيوتر"
+    },
+    {
+      "src": "shot-wide-2.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "قانون أوم مع الدائرة التفاعلية"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "الاختبارات",
+      "short_name": "الاختبارات",
+      "url": "./#exam",
+      "icons": [
+        {
+          "src": "icon-96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "أخطائي",
+      "short_name": "أخطائي",
+      "url": "./#review",
+      "icons": [
+        {
+          "src": "icon-96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
