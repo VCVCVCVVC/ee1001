@@ -1,6 +1,6 @@
 // sw.js: the service worker. Everything the site needs is stored on the first visit, then served from the device.
 // build.mjs fills in the version and the list, so a new build is a new version.
-const VERSION = 'e6811006ca', CACHE = 'ee1001-' + VERSION, FILES = ["./","app.js","data.js","icon-180.png","icon-192.png","icon-512.png","icon-96.png","icon-maskable-192.png","icon-maskable-512.png","main.js","manifest.webmanifest","slides-civil.js","slides-elec.js","slides-intro.js","slides-mech.js","slides-mecha.js","style.css"];
+const VERSION = '5657619a90', CACHE = 'ee1001-' + VERSION, FILES = ["./","app.js","data.js","icon-180.png","icon-192.png","icon-512.png","icon-96.png","icon-maskable-192.png","icon-maskable-512.png","main.js","manifest.webmanifest","slides-civil.js","slides-elec.js","slides-intro.js","slides-mech.js","slides-mecha.js","style.css"];
 self.addEventListener('install', (e) => e.waitUntil((async () => {
   const c = await caches.open(CACHE);
   for (let i = 0; i < FILES.length; i += 12) await c.addAll(FILES.slice(i, i + 12).map((f) => new Request(f, { cache: 'reload' }))); // twelve at a time

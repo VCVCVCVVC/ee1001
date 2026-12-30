@@ -175,5 +175,6 @@
 <script src="data.js"></script>
 <script src="app.js"></script>
 <script src="main.js"></script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {}); // here as well as in main.js, because PWABuilder reads this line from the page</script>
 </body>
 </html>
